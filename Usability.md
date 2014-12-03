@@ -18,6 +18,11 @@ Schlatter, Tania & Levinson, Deborah. (2013) Layout. In _Visual Usability_.
 
 ## Color
 ### Sources
+Schlatter, Tania & Levinson, Deborah. (2013) Color. In _Visual Usability_.
+
+## Images
+### Sources
+Schlatter, Tania & Levinson, Deborah. (2013) Imagery. In _Visual Usability_.
 
 ## Forms and Controls
 ### Sources
