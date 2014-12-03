@@ -19,7 +19,11 @@ Schlatter, Tania & Levinson, Deborah. (2013) Layout. In _Visual Usability_.
 ## Color
 ### Sources
 
-## Search Functions
+## Forms and Controls
+### Sources
+Schlatter, Tania & Levinson, Deborah. (2013) Controls and Affordances. In _Visual Usability_.
+
+## Searching
 ### Sources
 
 ## Subject Guides
