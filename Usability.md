@@ -6,12 +6,12 @@
 - Use cases
 
 ### Sources
+Schlatter, Tania & Levinson, Deborah. (2013) Consistency. In _Visual Usability_.
+Schlatter, Tania & Levinson, Deborah. (2013) Hierarchy. In _Visual Usability_.
 
 ## General Layout
 ### Sources
-
-## Navigation
-### Sources
+Schlatter, Tania & Levinson, Deborah. (2013) Layout. In _Visual Usability_.
 
 ## Page Content
 ### Sources
