@@ -1,9 +1,9 @@
 **NOTE:** Many of the sources cited by [usability.gov](http://guidelines.usability.gov/) are _very_ dated. Exercise judgment when including them.
 
 ## Principles
-Consistency
-Hierarchy
-Use cases
+- Consistency
+- Hierarchy
+- Use cases
 ### Sources
 
 ## General Layout
