@@ -31,6 +31,7 @@ Schlatter, Tania & Levinson, Deborah. (2013). Imagery. In _Visual Usability_.
 ### Sources
 Schlatter, Tania & Levinson, Deborah. (2013). Controls and Affordances. In _Visual Usability_.
 Krug, Steve. (2013). Billboard Design 101. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
+Krug, Steve. (2013). Omit Needless Words. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
 ## Searching
 ### Sources
