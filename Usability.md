@@ -42,6 +42,7 @@ Krug, Steve. (2013). Omit Needless Words. In _Don't Make Me Think, Revisited: a 
 
 ## Searching
 ### Sources
+Krug, Steve. (2013). Street Signs and Breadcrumbs. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
 ## Subject Guides
 ### Sources
