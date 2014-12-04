@@ -13,6 +13,7 @@ Krug, Steve. (2013). Billboard Design 101. In _Don't Make Me Think, Revisited: a
 ## General Layout
 ### Sources
 Schlatter, Tania & Levinson, Deborah. (2013) Layout. In _Visual Usability_.
+Krug, Steve. (2013). The Big Bang Theory of Web Design. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
 ## Navigation
 ### Sources
