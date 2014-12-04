@@ -14,6 +14,10 @@ Krug, Steve. (2013). Billboard Design 101. In _Don't Make Me Think, Revisited: a
 ### Sources
 Schlatter, Tania & Levinson, Deborah. (2013) Layout. In _Visual Usability_.
 
+## Navigation
+### Sources
+Krug, Steve. (2013). Street Signs and Breadcrumbs. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
+
 ## Home page
 ### Sources
 
