@@ -7,12 +7,15 @@
 
 ### Sources
 Schlatter, Tania & Levinson, Deborah. (2013). Consistency. In _Visual Usability_.
+
 Schlatter, Tania & Levinson, Deborah. (2013). Hierarchy. In _Visual Usability_.
+
 Krug, Steve. (2013). Billboard Design 101. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
 ## General Layout
 ### Sources
 Schlatter, Tania & Levinson, Deborah. (2013) Layout. In _Visual Usability_.
+
 Krug, Steve. (2013). The Big Bang Theory of Web Design. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
 ## Navigation
@@ -25,6 +28,7 @@ Krug, Steve. (2013). Street Signs and Breadcrumbs. In _Don't Make Me Think, Revi
 ## Page Content
 ### Sources
 Krug, Steve. (2013). Billboard Design 101. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
+
 Krug, Steve. (2013). Omit Needless Words. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
 ## Color
@@ -38,7 +42,9 @@ Schlatter, Tania & Levinson, Deborah. (2013). Imagery. In _Visual Usability_.
 ## Forms and Controls
 ### Sources
 Schlatter, Tania & Levinson, Deborah. (2013). Controls and Affordances. In _Visual Usability_.
+
 Krug, Steve. (2013). Billboard Design 101. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
+
 Krug, Steve. (2013). Omit Needless Words. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
 ## Searching
