@@ -12,7 +12,9 @@ Schlatter, Tania & Levinson, Deborah. (2013). Hierarchy. In _Visual Usability_.
 
 Krug, Steve. (2013). Billboard Design 101. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
-Becker, Danielle A., and Lauren Yannotta. "Modeling a Library Website Redesign Process: Developing a User-Centered Website through Usability Testing." Information Technology and Libraries (Online) 32.1 (2013): 6-22.  
+Becker, Danielle A., and Lauren Yannotta. "Modeling a Library Website Redesign Process: Developing a User-Centered Website through Usability Testing." Information Technology and Libraries (Online) 32.1 (2013): 6-22. 
+
+Chow, Anthony S., Michelle Bridges, and Patricia Commander. "The Website Design and Usability of US Academic and Public Libraries: Findings from a Nationwide Study." Reference & User Services Quarterly 53.3 (2014): 253-65. 
 
 ## General Layout
 ### Sources
