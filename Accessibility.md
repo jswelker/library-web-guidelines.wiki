@@ -2,6 +2,8 @@
 ### Sources
 Krug, Steve. (2013). Mobile: It's Not Just a City in Alabama Anymore. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
+Kim, Bohyun. "Responsive Web Design, Discoverability, and Mobile Challenge." Library Technology Reports 49.6 (2013): 29,39,2.
+
 ## Typefaces and Readability
 ### Sources
 Schlatter, Tania & Levinson, Deborah. (2013) Type. In _Visual Usability_.
