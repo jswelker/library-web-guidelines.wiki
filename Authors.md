@@ -1,7 +1,10 @@
 Please add a paragraph with your name, institution, state (or country if outside US), and job title. Keep the list in alphabetical order by last name.
 
 ***
-
+**Deirdre Costello**    
+Sr. UX Researcher     
+EBSCO Information Services   
+ 
 **Stephen Francoeur**
 
 User Experience Librarian
