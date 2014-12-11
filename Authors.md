@@ -9,6 +9,10 @@ EBSCO Information Services
 User Experience Librarian  
 Baruch College (NY)
 
+**Junior Tidal**  
+Web Services & Multimedia Librarian
+New York City College of Technology (NY)
+
 **Josh Welker**  
 Information Technology Librarian  
 University of Central Missouri (MO)  
