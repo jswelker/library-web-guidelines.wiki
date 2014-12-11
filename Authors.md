@@ -2,6 +2,9 @@ Please add a paragraph with your name, institution, state (or country if outside
 
 ***
 
+**Stephen Francoeur**
+User Experience Librarian
+Baruch College (NY)
 
 **Josh Welker**  
 Information Technology Librarian  
