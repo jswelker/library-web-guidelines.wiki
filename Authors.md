@@ -5,8 +5,8 @@ Please add a paragraph with your name, institution, state (or country if outside
 Sr. UX Researcher     
 EBSCO Information Services   
  
-**Stephen Francoeur**
-User Experience Librarian
+**Stephen Francoeur**  
+User Experience Librarian  
 Baruch College (NY)
 
 **Josh Welker**  
