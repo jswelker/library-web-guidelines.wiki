@@ -1,3 +1,5 @@
+**This organizational structure is out of date**
+
 ## Contents
 - [Usability](https://github.com/jswelker/library-web-guidelines/wiki/Usability)
  	- [General layout](https://github.com/jswelker/library-web-guidelines/wiki/Usability#general-layout)
