@@ -2,9 +2,6 @@ Please add a paragraph with your name, institution, state (or country if outside
 
 ***
 
-**Deirdre Costello**
-Sr. UX Researcher
-EBSCO Information Services
 
 **Josh Welker**  
 Information Technology Librarian  
