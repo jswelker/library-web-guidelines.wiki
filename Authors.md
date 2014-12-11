@@ -6,7 +6,6 @@ Sr. UX Researcher
 EBSCO Information Services   
  
 **Stephen Francoeur**
-
 User Experience Librarian
 Baruch College (NY)
 
