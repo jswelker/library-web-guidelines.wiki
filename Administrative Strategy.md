@@ -13,3 +13,9 @@ Krug, Steve. (2013). Usability Testing on 10 Cents a Day. In _Don't Make Me Thin
 
 ## Maintainability
 ### Sources
+
+## Content Strategy  
+### Sources
+
+## Content Management
+### Sources
