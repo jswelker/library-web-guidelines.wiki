@@ -10,7 +10,8 @@ User Experience Librarian
 Baruch College (NY)
 
 **Junior Tidal**  
-Web Services & Multimedia Librarian
+Web Services & Multimedia Librarian  
+
 New York City College of Technology (NY)
 
 **Josh Welker**  
