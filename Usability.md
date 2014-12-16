@@ -7,6 +7,9 @@ Clark, Katie and Smith, Jane McCleneghan. (2007). Dream Catcher: Capturing Stude
 ### Sources    
 ## Page Content    
 ### Sources    
+
+Costello, Deirdre. (2014). "UI Content Strategy: Writing Content for Academic Library Users." EBSCO Information Services, Ipswich, MA. Nov 11 2014. Webinar. http://vimeo.com/111773475    
+
 ## Search Functions    
 ### Sources    
 ## Subject Guides   
