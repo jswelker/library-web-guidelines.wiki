@@ -17,3 +17,6 @@ New York City College of Technology (NY)
 Information Technology Librarian  
 University of Central Missouri (MO)  
 
+**Lisa Gayhart**  
+Digital Communications Services Librarian  
+University of Toronto Libraries (ON, CAN) 
