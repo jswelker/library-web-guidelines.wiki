@@ -9,6 +9,10 @@ EBSCO Information Services
 User Experience Librarian  
 Baruch College (NY)
 
+**Vicki Siler**  
+Emerging Technologies Librarian  
+Elon University (NC) 
+
 **Junior Tidal**  
 Web Services & Multimedia Librarian  
 New York City College of Technology (NY)
@@ -20,3 +24,5 @@ University of Central Missouri (MO)
 **Lisa Gayhart**  
 Digital Communications Services Librarian  
 University of Toronto Libraries (ON, CAN) 
+
+
