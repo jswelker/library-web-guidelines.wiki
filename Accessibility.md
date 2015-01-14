@@ -14,6 +14,7 @@ Krug, Steve. (2013). Accessibility and You. In _Don't Make Me Think, Revisited: 
 
 ## Colorblindness Accommodation
 ### Sources
+Comeaux, Dave, and Axel Schmetzke. "Accessibility of Academic Library Web Sites in North America." Library Hi Tech 31.1 (2013): 8-33.
 
 ## Screen Reader Accommodation
 ### Sources
