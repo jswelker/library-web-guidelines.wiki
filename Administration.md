@@ -10,4 +10,7 @@ Gallant, J. W., & Wright, L. B. (2014). Planning for Iteration-Focused User Expe
 
 ## Management and decision-making   
 ### Sources   
-Paul, A., & Erdelez, S. (2013). Implementation and Use of Web Analytics for Academic Library Websites. World Digital Libraries, 6(2), 115-132.    
+IDEO. (2014). _Design Thinking for Libraries: A Toolkit for Patron-Centered Design._ Retrieved from http://designthinkingforlibraries.com/terms.html       
+
+Paul, A., & Erdelez, S. (2013). Implementation and Use of Web Analytics for Academic Library Websites. World Digital Libraries, 6(2), 115-132.         
+     
