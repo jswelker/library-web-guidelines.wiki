@@ -5,6 +5,8 @@ Bordac, Sarah, and Jean Rainwater. 2008. "User-Centered Design in Practice: The 
 
 Chang, May. 2008. "An Agile Approach to Library IT Innovations." Library Hi Tech 28, no. 4: 672-689. 
 
+Critchlow, M., Friedman, L., & Suchy, D. (2010). Using an Agile-based Approach to Develop a Library Mobile Website. Code4lib Journal, (12), 1-8.
+
 Ellis, S., & Callahan, M. (2012). Prototyping as a Process for Improved User Experience with Library and Archives Websites. Code4lib Journal, (18), 1-14.
 
 ## Usability Testing   
@@ -21,6 +23,8 @@ Gallant, J. W., & Wright, L. B. (2014). Planning for Iteration-Focused User Expe
 ### Sources   
 
 Bordac, Sarah, and Jean Rainwater. 2008. "User-Centered Design in Practice: The Brown University Experience." Journal Of Web Librarianship 2, no. 2/3: 109-138. Library, Information Science & Technology Abstracts with Full Text, EBSCOhost (accessed June 9, 2015).
+
+Critchlow, M., Friedman, L., & Suchy, D. (2010). Using an Agile-based Approach to Develop a Library Mobile Website. Code4lib Journal, (12), 1-8.
 
 IDEO. (2014). _Design Thinking for Libraries: A Toolkit for Patron-Centered Design._ Retrieved from http://designthinkingforlibraries.com/terms.html       
 
