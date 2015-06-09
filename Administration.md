@@ -1,18 +1,19 @@
-## Agile Methodology   
+## Development Cycles and Agile Methodology   
 ### Sources   
 
 Bordac, Sarah, and Jean Rainwater. 2008. "User-Centered Design in Practice: The Brown University Experience." Journal Of Web Librarianship 2, no. 2/3: 109-138. Library, Information Science & Technology Abstracts with Full Text, EBSCOhost (accessed June 9, 2015).
 
-## Development Cycle   
-### Sources   
+Chang, May. 2008. "An Agile Approach to Library IT Innovations." Library Hi Tech 28, no. 4: 672-689. 
 
-Bordac, Sarah, and Jean Rainwater. 2008. "User-Centered Design in Practice: The Brown University Experience." Journal Of Web Librarianship 2, no. 2/3: 109-138. Library, Information Science & Technology Abstracts with Full Text, EBSCOhost (accessed June 9, 2015).
+Ellis, S., & Callahan, M. (2012). Prototyping as a Process for Improved User Experience with Library and Archives Websites. Code4lib Journal, (18), 1-14.
 
 ## Usability Testing   
 ### Sources   
 Becker, D. A., & Yannotta, L. (2013). Modeling a Library Website Redesign Process: Developing a User-Centered Website Through Usability Testing. Information Technology & Libraries, 32(1), 6-22.   
 
 Bordac, Sarah, and Jean Rainwater. 2008. "User-Centered Design in Practice: The Brown University Experience." Journal Of Web Librarianship 2, no. 2/3: 109-138. Library, Information Science & Technology Abstracts with Full Text, EBSCOhost (accessed June 9, 2015).
+
+Ellis, S., & Callahan, M. (2012). Prototyping as a Process for Improved User Experience with Library and Archives Websites. Code4lib Journal, (18), 1-14.
 
 Gallant, J. W., & Wright, L. B. (2014). Planning for Iteration-Focused User Experience Testing in an Academic Library. Internet Reference Services Quarterly, 19(1), 49-64.   
 
