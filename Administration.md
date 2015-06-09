@@ -9,6 +9,8 @@ Critchlow, M., Friedman, L., & Suchy, D. (2010). Using an Agile-based Approach t
 
 Ellis, S., & Callahan, M. (2012). Prototyping as a Process for Improved User Experience with Library and Archives Websites. Code4lib Journal, (18), 1-14.
 
+Forsman, D. (2014). Introducing agile principles and management to a library organization. IATUL Annual Conference Proceedings, (35), 1-11.
+
 ## Usability Testing   
 ### Sources   
 Becker, D. A., & Yannotta, L. (2013). Modeling a Library Website Redesign Process: Developing a User-Centered Website Through Usability Testing. Information Technology & Libraries, 32(1), 6-22.   
