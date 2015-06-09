@@ -7,6 +7,8 @@ Chang, May. 2008. "An Agile Approach to Library IT Innovations." Library Hi Tech
 
 Critchlow, M., Friedman, L., & Suchy, D. (2010). Using an Agile-based Approach to Develop a Library Mobile Website. Code4lib Journal, (12), 1-8.
 
+Cunningham, Ward. 2001. "Agile Manifesto." http://agilemanifesto.org/
+
 Ellis, S., & Callahan, M. (2012). Prototyping as a Process for Improved User Experience with Library and Archives Websites. Code4lib Journal, (18), 1-14.
 
 Forsman, D. (2014). Introducing agile principles and management to a library organization. IATUL Annual Conference Proceedings, (35), 1-11.
