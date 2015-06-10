@@ -4,8 +4,12 @@
 - Consistency
 - Hierarchy
 - Use cases
+- Information Architecture
+- Interaction Cost
 
 ### Sources
+Budiu, Raluca. (2013). Interaction Cost. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/interaction-cost-definition/
+
 Schlatter, Tania & Levinson, Deborah. (2013). Consistency. In _Visual Usability_.
 
 Schlatter, Tania & Levinson, Deborah. (2013). Hierarchy. In _Visual Usability_.
