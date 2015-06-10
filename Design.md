@@ -27,6 +27,9 @@ Krug, Steve. (2013). The Big Bang Theory of Web Design. In _Don't Make Me Think,
 ## Information Architecture (IA)
 ### Sources
 
+Budiu, Raluca. (2015). Accordions on Mobile. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/mobile-accordions/
+
+Loranger, Hoa. (2014). Accordions Are Not Always the Answer for Complex Content on Desktops. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/accordions-complex-content/
 
 ## Navigation
 ### Sources
