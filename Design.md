@@ -18,12 +18,16 @@ Chow, Anthony S., Michelle Bridges, and Patricia Commander. "The Website Design 
 
 ## General Layout
 ### Sources
+Clark, Katie and Smith, Jane McCleneghan. (2007). Dream Catcher: Capturing Student-Inspired Ideas for the Libraries' Web site. in _Studying students: The undergraduate research project at the University of Rochester_. Assoc of Cllge & Rsrch Libr. http://www.ala.org/acrl/sites/ala.org.acrl/files/content/publications/booksanddigitalresources/digital/Foster-Gibbons_cmpd.pdf
+
 Schlatter, Tania & Levinson, Deborah. (2013) Layout. In _Visual Usability_.
 
 Krug, Steve. (2013). The Big Bang Theory of Web Design. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
 ## Navigation
 ### Sources
+Hulseberg, A., & Monson, S. (2011). Investigating a Student-Driven Taxonomy for Library Website Design. Journal Of Electronic Resources Librarianship, 23(4), 361-378.    
+
 Krug, Steve. (2013). Street Signs and Breadcrumbs. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
 ## Home page
@@ -31,6 +35,10 @@ Krug, Steve. (2013). Street Signs and Breadcrumbs. In _Don't Make Me Think, Revi
 
 ## Page Content
 ### Sources
+Blakiston, R. b. (2013). Developing a Content Strategy for an Academic Library Website. Journal Of Electronic Resources Librarianship, 25(3), 175-191. 
+
+Costello, Deirdre. (2014). "UI Content Strategy: Writing Content for Academic Library Users." EBSCO Information Services, Ipswich, MA. Nov 11 2014. Webinar. http://vimeo.com/111773475    
+
 Krug, Steve. (2013). Billboard Design 101. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
 Krug, Steve. (2013). Omit Needless Words. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
