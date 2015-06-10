@@ -24,6 +24,10 @@ Schlatter, Tania & Levinson, Deborah. (2013) Layout. In _Visual Usability_.
 
 Krug, Steve. (2013). The Big Bang Theory of Web Design. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
+## Information Architecture (IA)
+### Sources
+
+
 ## Navigation
 ### Sources
 Hulseberg, A., & Monson, S. (2011). Investigating a Student-Driven Taxonomy for Library Website Design. Journal Of Electronic Resources Librarianship, 23(4), 361-378.    
