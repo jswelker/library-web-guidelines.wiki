@@ -19,6 +19,7 @@ Krug, Steve. (2013). Billboard Design 101. In _Don't Make Me Think, Revisited: a
 Schlatter, Tania & Levinson, Deborah. (2013). Consistency. In _Visual Usability_.
 
 Schlatter, Tania & Levinson, Deborah. (2013). Hierarchy. In _Visual Usability_.
+
 ## General Layout
 ### Sources
 
@@ -29,6 +30,8 @@ Clark, Katie and Smith, Jane McCleneghan. (2007). Dream Catcher: Capturing Stude
 Krug, Steve. (2013). The Big Bang Theory of Web Design. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
 Loranger, Hoa. (2013). Fight Against “Right-Rail Blindness”. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/fight-right-rail-blindness/.
+
+Nielsen, Jakob. (2012). Computer Screens Getting Bigger. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/computer-screens-getting-bigger/.
 
 Nielsen, Jakob. (2013). User Expertise Stagnates at Lower Levels. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/stagnating-expertise/.
 
@@ -52,6 +55,8 @@ Nielsen, Jakob. (1997). How Users Read on the Web. In Nielson Norman Group: Evid
 Nielsen, Jakob. (2003). Information Foraging: Why Google Makes People Leave Your Site Faster. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/information-scent/.
 
 Nielsen, Jakob. (2010). Mental Models. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/mental-models/.
+
+Nielsen, Jakob. (2011). How Long Do Users Stay on Web Pages? In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/how-long-do-users-stay-on-web-pages/.
 
 Nielsen, Jakob. (2011). Mini-IA: Structuring the Information About a Concept. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/mini-ia-structuring-information/
 
