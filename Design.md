@@ -112,6 +112,8 @@ Nielson, Jakob. (2011). Mini-IA: Structuring the Information About a Concept. In
 ## Color and Font
 ### Sources
 
+Loranger, Hoa. (2015). Beyond Blue Links: Making Clickable Elements Recognizable. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/clickable-elements/.
+
 Nielsen, Jakob. (2004). Guidelines for Visualizing Links. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/guidelines-for-visualizing-links/.
 
 Nielsen, Jakob. (2007). Fancy Formatting, Fancy Words = Looks Like a Promotion = Ignored. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/fancy-formatting-looks-like-an-ad/.
@@ -124,6 +126,8 @@ Schlatter, Tania & Levinson, Deborah. (2013). Color. In _Visual Usability_.
 ### Sources
 
 Bedford, Aurora. (2014). Icon Usability. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/icon-usability/.
+
+Loranger, Hoa. (2015). Beyond Blue Links: Making Clickable Elements Recognizable. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/clickable-elements/.
 
 Schlatter, Tania & Levinson, Deborah. (2013). Imagery. In _Visual Usability_.
 
