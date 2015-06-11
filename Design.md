@@ -28,6 +28,8 @@ Clark, Katie and Smith, Jane McCleneghan. (2007). Dream Catcher: Capturing Stude
 
 Krug, Steve. (2013). The Big Bang Theory of Web Design. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
+Loranger, Hoa. (2013). Fight Against “Right-Rail Blindness”. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/fight-right-rail-blindness/.
+
 Nielsen, Jakob. (2013). User Expertise Stagnates at Lower Levels. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/stagnating-expertise/.
 
 Schade, Amy. (2015). The Fold Manifesto: Why the Page Fold Still Matters. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/page-fold-manifesto/.
@@ -71,6 +73,8 @@ Krug, Steve. (2013). Street Signs and Breadcrumbs. In _Don't Make Me Think, Revi
 Nielsen, Jakob. (2013). User Expertise Stagnates at Lower Levels. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/stagnating-expertise/.
 
 Pernice, Kara. (2014). Quicklinks: Bad Label or Indicative of Usability Issues. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/quicklinks-label-intranet/.
+
+Whitenton, Katherine. (2013). Flat vs. Deep Website Hierarchies. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/flat-vs-deep-hierarchy/.
 
 Whitenton, Katherine. (2015). Top 3 IA Questions about Navigation Menus. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/ia-questions-navigation-menus/.
 
