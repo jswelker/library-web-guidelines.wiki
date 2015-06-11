@@ -48,6 +48,8 @@ Whitenton, Katherine. (2015). Top 3 IA Questions about Navigation Menus. In Niel
 ## Navigation
 ### Sources
 
+Budiu, Raluca. (2014). Search Is Not Enough: Synergy Between Navigation and Search. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/search-not-enough/.
+
 Cardello, Jennifer and Whitenton, Kathryn. (2014). Killing Off the Global Navigation: One Trend to Avoid. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/killing-global-navigation-one-trend-avoid/.
 
 Hulseberg, A., & Monson, S. (2011). Investigating a Student-Driven Taxonomy for Library Website Design. Journal Of Electronic Resources Librarianship, 23(4), 361-378.    
