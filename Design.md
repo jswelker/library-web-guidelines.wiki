@@ -24,9 +24,11 @@ Chow, Anthony S., Michelle Bridges, and Patricia Commander. "The Website Design 
 ### Sources
 Clark, Katie and Smith, Jane McCleneghan. (2007). Dream Catcher: Capturing Student-Inspired Ideas for the Libraries' Web site. in _Studying students: The undergraduate research project at the University of Rochester_. Assoc of Cllge & Rsrch Libr. http://www.ala.org/acrl/sites/ala.org.acrl/files/content/publications/booksanddigitalresources/digital/Foster-Gibbons_cmpd.pdf
 
-Schlatter, Tania & Levinson, Deborah. (2013) Layout. In _Visual Usability_.
-
 Krug, Steve. (2013). The Big Bang Theory of Web Design. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
+
+Schade, Amy. (2015). The Fold Manifesto: Why the Page Fold Still Matters. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/page-fold-manifesto/.
+
+Schlatter, Tania & Levinson, Deborah. (2013) Layout. In _Visual Usability_.
 
 ## Information Architecture (IA)
 ### Sources
