@@ -21,6 +21,9 @@ Schlatter, Tania & Levinson, Deborah. (2013). Consistency. In _Visual Usability_
 Schlatter, Tania & Levinson, Deborah. (2013). Hierarchy. In _Visual Usability_.
 ## General Layout
 ### Sources
+
+Budiu, Raluca. (2014). Maximize the Content-to-Chrome Ratio, Not the Amount of Content on Screen. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/content-chrome-ratio/.
+
 Clark, Katie and Smith, Jane McCleneghan. (2007). Dream Catcher: Capturing Student-Inspired Ideas for the Libraries' Web site. in _Studying students: The undergraduate research project at the University of Rochester_. Assoc of Cllge & Rsrch Libr. http://www.ala.org/acrl/sites/ala.org.acrl/files/content/publications/booksanddigitalresources/digital/Foster-Gibbons_cmpd.pdf
 
 Krug, Steve. (2013). The Big Bang Theory of Web Design. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
