@@ -54,11 +54,13 @@ Nielsen, Jakob. (2013). User Expertise Stagnates at Lower Levels. In Nielsen Nor
 ## Home page
 ### Sources
 
-## Page Content
+## Page Body
 ### Sources
 Blakiston, R. b. (2013). Developing a Content Strategy for an Academic Library Website. Journal Of Electronic Resources Librarianship, 25(3), 175-191. 
 
 Costello, Deirdre. (2014). "UI Content Strategy: Writing Content for Academic Library Users." EBSCO Information Services, Ipswich, MA. Nov 11 2014. Webinar. http://vimeo.com/111773475    
+
+Farrell, Susan. (2015). An FAQ’s User Experience Deconstructed. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/faq-ux-deconstructed/
 
 Krug, Steve. (2013). Billboard Design 101. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
