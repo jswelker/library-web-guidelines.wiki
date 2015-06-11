@@ -8,7 +8,7 @@
 - Interaction Cost
 
 ### Sources
-Budiu, Raluca. (2013). Interaction Cost. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/interaction-cost-definition/
+Budiu, Raluca. (2013). Interaction Cost. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/interaction-cost-definition/.
 
 Becker, Danielle A., and Lauren Yannotta. "Modeling a Library Website Redesign Process: Developing a User-Centered Website through Usability Testing." Information Technology and Libraries (Online) 32.1 (2013): 6-22. 
 
@@ -102,11 +102,14 @@ Schlatter, Tania & Levinson, Deborah. (2013). Imagery. In _Visual Usability_.
 
 ## Forms and Controls
 ### Sources
-Schlatter, Tania & Levinson, Deborah. (2013). Controls and Affordances. In _Visual Usability_.
 
 Krug, Steve. (2013). Billboard Design 101. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
 Krug, Steve. (2013). Omit Needless Words. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
+
+Schlatter, Tania & Levinson, Deborah. (2013). Controls and Affordances. In _Visual Usability_.
+
+Sherwin, Katie. (2014). Placeholders in Form Fields Are Harmful. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/form-design-placeholders/.
 
 ## Search
 ### Sources
