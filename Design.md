@@ -10,16 +10,15 @@
 ### Sources
 Budiu, Raluca. (2013). Interaction Cost. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/interaction-cost-definition/
 
-Schlatter, Tania & Levinson, Deborah. (2013). Consistency. In _Visual Usability_.
-
-Schlatter, Tania & Levinson, Deborah. (2013). Hierarchy. In _Visual Usability_.
-
-Krug, Steve. (2013). Billboard Design 101. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
-
 Becker, Danielle A., and Lauren Yannotta. "Modeling a Library Website Redesign Process: Developing a User-Centered Website through Usability Testing." Information Technology and Libraries (Online) 32.1 (2013): 6-22. 
 
 Chow, Anthony S., Michelle Bridges, and Patricia Commander. "The Website Design and Usability of US Academic and Public Libraries: Findings from a Nationwide Study." Reference & User Services Quarterly 53.3 (2014): 253-65. 
 
+Krug, Steve. (2013). Billboard Design 101. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
+
+Schlatter, Tania & Levinson, Deborah. (2013). Consistency. In _Visual Usability_.
+
+Schlatter, Tania & Levinson, Deborah. (2013). Hierarchy. In _Visual Usability_.
 ## General Layout
 ### Sources
 Clark, Katie and Smith, Jane McCleneghan. (2007). Dream Catcher: Capturing Student-Inspired Ideas for the Libraries' Web site. in _Studying students: The undergraduate research project at the University of Rochester_. Assoc of Cllge & Rsrch Libr. http://www.ala.org/acrl/sites/ala.org.acrl/files/content/publications/booksanddigitalresources/digital/Foster-Gibbons_cmpd.pdf
@@ -37,6 +36,8 @@ Schlatter, Tania & Levinson, Deborah. (2013) Layout. In _Visual Usability_.
 
 Budiu, Raluca. (2015). Accordions on Mobile. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/mobile-accordions/
 
+Cardello, Jennifer. (2014). The Difference Between Information Architecture (IA) and Navigation. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/ia-vs-navigation/.
+
 Loranger, Hoa. (2014). Accordions Are Not Always the Answer for Complex Content on Desktops. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/accordions-complex-content/
 
 Nielsen, Jakob. (2003). Information Foraging: Why Google Makes People Leave Your Site Faster. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/information-scent/
@@ -51,6 +52,8 @@ Whitenton, Katherine. (2015). Top 3 IA Questions about Navigation Menus. In Niel
 ### Sources
 
 Budiu, Raluca. (2014). Search Is Not Enough: Synergy Between Navigation and Search. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/search-not-enough/.
+
+Cardello, Jennifer. (2014). The Difference Between Information Architecture (IA) and Navigation. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/ia-vs-navigation/.
 
 Cardello, Jennifer and Whitenton, Kathryn. (2014). Killing Off the Global Navigation: One Trend to Avoid. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/killing-global-navigation-one-trend-avoid/.
 
@@ -89,6 +92,9 @@ Schlatter, Tania & Levinson, Deborah. (2013). Color. In _Visual Usability_.
 
 ## Images
 ### Sources
+
+Bedford, Aurora. (2014). Icon Usability. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/icon-usability/.
+
 Schlatter, Tania & Levinson, Deborah. (2013). Imagery. In _Visual Usability_.
 
 ## Forms and Controls
