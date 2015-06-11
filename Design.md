@@ -26,6 +26,8 @@ Clark, Katie and Smith, Jane McCleneghan. (2007). Dream Catcher: Capturing Stude
 
 Krug, Steve. (2013). The Big Bang Theory of Web Design. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
+Nielsen, Jakob. (2013). User Expertise Stagnates at Lower Levels. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/stagnating-expertise/.
+
 Schade, Amy. (2015). The Fold Manifesto: Why the Page Fold Still Matters. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/page-fold-manifesto/.
 
 Schlatter, Tania & Levinson, Deborah. (2013) Layout. In _Visual Usability_.
@@ -37,13 +39,17 @@ Budiu, Raluca. (2015). Accordions on Mobile. In Nielson Norman Group: Evidence-B
 
 Loranger, Hoa. (2014). Accordions Are Not Always the Answer for Complex Content on Desktops. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/accordions-complex-content/
 
-Nielson, Jakob. (2011). Mini-IA: Structuring the Information About a Concept. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/mini-ia-structuring-information/
+Nielsen, Jakob. (2003). Information Foraging: Why Google Makes People Leave Your Site Faster. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/information-scent/
+
+Nielsen, Jakob. (2011). Mini-IA: Structuring the Information About a Concept. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/mini-ia-structuring-information/
 
 ## Navigation
 ### Sources
 Hulseberg, A., & Monson, S. (2011). Investigating a Student-Driven Taxonomy for Library Website Design. Journal Of Electronic Resources Librarianship, 23(4), 361-378.    
 
 Krug, Steve. (2013). Street Signs and Breadcrumbs. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
+
+Nielsen, Jakob. (2013). User Expertise Stagnates at Lower Levels. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/stagnating-expertise/.
 
 ## Home page
 ### Sources
