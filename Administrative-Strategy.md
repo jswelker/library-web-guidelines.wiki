@@ -25,6 +25,8 @@ Bedford, Aurora. 2014. Segment Analytics Data Using Personas. Nielson Norman Gro
 
 Bedford, Aurora. 2015. Personas Make Users Memorable for Product Team Members. Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/persona/
 
+Boag, Paul. (2015). All You Need to Know About Customer Journey Mapping. In Smashing Magazine. Retrieved from http://www.smashingmagazine.com/2015/01/15/all-about-customer-journey-mapping/.
+
 Bordac, Sarah, and Jean Rainwater. 2008. "User-Centered Design in Practice: The Brown University Experience." Journal Of Web Librarianship 2, no. 2/3: 109-138. Library, Information Science & Technology Abstracts with Full Text, EBSCOhost (accessed June 9, 2015).
 
 Ellis, S., & Callahan, M. 2012. Prototyping as a Process for Improved User Experience with Library and Archives Websites. Code4lib Journal, (18), 1-14.
