@@ -47,7 +47,9 @@ Loranger, Hoa. (2013). Avoid Category Names That Suck. In Nielson Norman Group: 
 
 Loranger, Hoa. (2014). Accordions Are Not Always the Answer for Complex Content on Desktops. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/accordions-complex-content/
 
-Nielsen, Jakob. (2003). Information Foraging: Why Google Makes People Leave Your Site Faster. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/information-scent/
+Nielsen, Jakob. (1997). How Users Read on the Web. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/how-users-read-on-the-web/.
+
+Nielsen, Jakob. (2003). Information Foraging: Why Google Makes People Leave Your Site Faster. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/information-scent/.
 
 Nielsen, Jakob. (2010). Mental Models. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/mental-models/.
 
