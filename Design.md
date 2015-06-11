@@ -111,6 +111,9 @@ Nielson, Jakob. (2011). Mini-IA: Structuring the Information About a Concept. In
 
 ## Color and Font
 ### Sources
+
+Nielsen, Jakob. (2004). Guidelines for Visualizing Links. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/guidelines-for-visualizing-links/.
+
 Nielsen, Jakob. (2007). Fancy Formatting, Fancy Words = Looks Like a Promotion = Ignored. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/fancy-formatting-looks-like-an-ad/.
 
 Nielsen, Jakob. (2012). Serif vs. Sans-Serif Fonts for HD Screens. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/serif-vs-sans-serif-fonts-hd-screens/.
@@ -135,6 +138,8 @@ Krug, Steve. (2013). Omit Needless Words. In _Don't Make Me Think, Revisited: a 
 Nielsen, Jakob. (2013). Auto-Forwarding Carousels and Accordions Annoy Users and Reduce Visibility. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/auto-forwarding/.
 
 Nielsen, Jakob. (2013). Explicitly State the Difference Between Options. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/explicit-differences/.
+
+Nielsen Norman Group. (2013). Form Design Quick Fix: Group Form Elements Effectively Using White Space. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/form-design-white-space/.
 
 Schlatter, Tania & Levinson, Deborah. (2013). Controls and Affordances. In _Visual Usability_.
 
