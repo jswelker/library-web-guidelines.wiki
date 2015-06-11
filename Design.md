@@ -113,6 +113,8 @@ Krug, Steve. (2013). Omit Needless Words. In _Don't Make Me Think, Revisited: a 
 
 Nielson, Jakob. (2011). Mini-IA: Structuring the Information About a Concept. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/mini-ia-structuring-information/
 
+Nielsen, Jakob and Loranger, Hoa. (2006). Writing for the Web. In Prioritizing Web Usability. Berkeley, CA: New Riders.
+
 ## Color and Font
 ### Sources
 
