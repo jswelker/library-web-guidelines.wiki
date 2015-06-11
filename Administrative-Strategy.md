@@ -68,6 +68,7 @@ Paul, A., & Erdelez, S. 2013. Implementation and Use of Web Analytics for Academ
 ## Content Strategy  
 ### Sources
 
+Nielsen, Jakob and Loranger, Hoa. (2006). Writing for the Web. In Prioritizing Web Usability. Berkeley, CA: New Riders.
 
 ## Content Management
 ### Sources
