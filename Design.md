@@ -35,6 +35,8 @@ Nielsen, Jakob. (2012). Computer Screens Getting Bigger. In Nielsen Norman Group
 
 Nielsen, Jakob. (2013). User Expertise Stagnates at Lower Levels. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/stagnating-expertise/.
 
+Nielsen, Jakob and Loranger, Hoa. (2006). Presenting Page Elements. In Prioritizing Web Usability. Berkeley, CA: New Riders.
+
 Schade, Amy. (2015). The Fold Manifesto: Why the Page Fold Still Matters. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/page-fold-manifesto/.
 
 Schlatter, Tania & Levinson, Deborah. (2013) Layout. In _Visual Usability_.
@@ -112,6 +114,8 @@ Krug, Steve. (2013). Billboard Design 101. In _Don't Make Me Think, Revisited: a
 Krug, Steve. (2013). Omit Needless Words. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
 Nielson, Jakob. (2011). Mini-IA: Structuring the Information About a Concept. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/mini-ia-structuring-information/
+
+Nielsen, Jakob and Loranger, Hoa. (2006). Presenting Page Elements. In Prioritizing Web Usability. Berkeley, CA: New Riders.
 
 Nielsen, Jakob and Loranger, Hoa. (2006). Writing for the Web. In Prioritizing Web Usability. Berkeley, CA: New Riders.
 
