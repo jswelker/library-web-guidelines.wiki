@@ -41,9 +41,13 @@ Budiu, Raluca. (2015). Accordions on Mobile. In Nielson Norman Group: Evidence-B
 
 Cardello, Jennifer. (2014). The Difference Between Information Architecture (IA) and Navigation. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/ia-vs-navigation/.
 
+Loranger, Hoa. (2013). Avoid Category Names That Suck. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/category-names-suck/.
+
 Loranger, Hoa. (2014). Accordions Are Not Always the Answer for Complex Content on Desktops. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/accordions-complex-content/
 
 Nielsen, Jakob. (2003). Information Foraging: Why Google Makes People Leave Your Site Faster. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/information-scent/
+
+Nielsen, Jakob. (2010). Mental Models. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/mental-models/.
 
 Nielsen, Jakob. (2011). Mini-IA: Structuring the Information About a Concept. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/mini-ia-structuring-information/
 
@@ -107,6 +111,8 @@ Krug, Steve. (2013). Billboard Design 101. In _Don't Make Me Think, Revisited: a
 
 Krug, Steve. (2013). Omit Needless Words. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
+Nielsen, Jakob. (2013). Explicitly State the Difference Between Options. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/explicit-differences/.
+
 Schlatter, Tania & Levinson, Deborah. (2013). Controls and Affordances. In _Visual Usability_.
 
 Sherwin, Katie. (2014). Placeholders in Form Fields Are Harmful. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/form-design-placeholders/.
@@ -116,6 +122,10 @@ Sherwin, Katie. (2014). Placeholders in Form Fields Are Harmful. In Nielson Norm
 Budiu, Raluca. (2014). Search Is Not Enough: Synergy Between Navigation and Search. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/search-not-enough/.
 
 Krug, Steve. (2013). Street Signs and Breadcrumbs. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
+
+Nielsen, Jakob. (2001). Search: Visible and Simple. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/search-visible-and-simple/.
+
+Sherwin, Katie. (2014). The Magnifying-Glass Icon in Search Design: Pros and Cons. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/magnifying-glass-icon/.
 
 Sherwin, Katie. (2015). Scoped Search: Dangerous, but Sometimes Useful. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/scoped-search/.
 
