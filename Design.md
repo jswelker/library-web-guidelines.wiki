@@ -81,6 +81,11 @@ Whitenton, Katherine. (2015). Top 3 IA Questions about Navigation Menus. In Niel
 ## Home page
 ### Sources
 
+Nielsen, Jakob. (2001). 113 Design Guidelines for Homepage Usability. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/113-design-guidelines-homepage-usability/.
+
+Nielsen, Jakob. (2002). Top 10 Guidelines for Homepage Usability. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/top-ten-guidelines-for-homepage-usability/.
+
+
 ## Page Body
 ### Sources
 Blakiston, R. b. (2013). Developing a Content Strategy for an Academic Library Website. Journal Of Electronic Resources Librarianship, 25(3), 175-191. 
