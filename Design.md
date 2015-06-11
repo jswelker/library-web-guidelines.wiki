@@ -95,8 +95,10 @@ Krug, Steve. (2013). Billboard Design 101. In _Don't Make Me Think, Revisited: a
 
 Krug, Steve. (2013). Omit Needless Words. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
-## Searching
+## Search
 ### Sources
+Budiu, Raluca. (2014). Search Is Not Enough: Synergy Between Navigation and Search. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/search-not-enough/.
+
 Krug, Steve. (2013). Street Signs and Breadcrumbs. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
 Sherwin, Katie. (2015). Scoped Search: Dangerous, but Sometimes Useful. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/scoped-search/.
