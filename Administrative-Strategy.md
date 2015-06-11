@@ -37,6 +37,10 @@ Loranger, Hoa. 2015. Practical Advice for Testing Content on Websites. Nielson N
 
 Nielsen, Jakob. 2000. Why You Only Need to Test with 5 Users. Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/
 
+Nielsen, Jakob. 2004. Card Sorting: How Many Users to Test. Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/card-sorting-how-many-users-to-test/.
+
+Nielsen, Jakob. 2009. Card Sorting: Pushing Users Beyond Terminology Matches. Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/card-sorting-terminology-matches/.
+
 Nielsen, Jakob. 2012. Usability 101: Introduction to Usability. Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/usability-101-introduction-to-usability/
 
 Pernice, Kara. 2014. Talking with Participants During a Usability Study. Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/talking-to-users/
