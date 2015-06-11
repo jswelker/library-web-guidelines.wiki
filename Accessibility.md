@@ -4,6 +4,8 @@ Krug, Steve. (2013). Mobile: It's Not Just a City in Alabama Anymore. In _Don't 
 
 Kim, Bohyun. "Responsive Web Design, Discoverability, and Mobile Challenge." Library Technology Reports 49.6 (2013): 29,39,2.
 
+Nielsen, Jakob. (2013). Mobile Content: If in Doubt, Leave It Out. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/condense-mobile-content/.
+
 Pendell, Kimberly D., and Michael S. Bowman. "Usability Study of a Library's Mobile Website: An Example from Portland State University." Information Technology and Libraries (Online) 31.2 (2012): 45-62. 
 
 ## Typefaces and Readability
