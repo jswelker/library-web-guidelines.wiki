@@ -45,6 +45,9 @@ Nielsen, Jakob. (2011). Mini-IA: Structuring the Information About a Concept. In
 
 ## Navigation
 ### Sources
+
+Cardello, Jennifer and Whitenton, Kathryn. (2014). Killing Off the Global Navigation: One Trend to Avoid. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/killing-global-navigation-one-trend-avoid/.
+
 Hulseberg, A., & Monson, S. (2011). Investigating a Student-Driven Taxonomy for Library Website Design. Journal Of Electronic Resources Librarianship, 23(4), 361-378.    
 
 Krug, Steve. (2013). Street Signs and Breadcrumbs. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
