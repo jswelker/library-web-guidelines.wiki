@@ -91,6 +91,8 @@ Nielsen, Jakob. (2013). User Expertise Stagnates at Lower Levels. In Nielsen Nor
 
 Nielsen, Jakob and Loranger, Hoa. (2006). Navigation and Information Architecture. In Prioritizing Web Usability. Berkeley, CA: New Riders.
 
+Pernice, Kara. (2014). A Link is a Promise. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/link-promise/.
+
 Pernice, Kara. (2014). Quicklinks: Bad Label or Indicative of Usability Issues. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/quicklinks-label-intranet/.
 
 Whitenton, Katherine. (2013). Flat vs. Deep Website Hierarchies. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/flat-vs-deep-hierarchy/.
@@ -179,6 +181,10 @@ Sherwin, Katie. (2015). Scoped Search: Dangerous, but Sometimes Useful. In Niels
 
 ## Subject Guides
 ### Sources
+
+Schofield, Michael. (2015). LibGuides - How Useable is the Three Column Layout? In LibUX: Design and User Experience for Libraries. Retrieved from http://libux.co/usability-of-multiple-column-layouts/.
+
+
 
 ## Library Hours
 ### Sources
