@@ -43,6 +43,8 @@ Nielsen, Jakob. (2003). Information Foraging: Why Google Makes People Leave Your
 
 Nielsen, Jakob. (2011). Mini-IA: Structuring the Information About a Concept. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/mini-ia-structuring-information/
 
+Pernice, Kara. (2014). Quicklinks: Bad Label or Indicative of Usability Issues. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/quicklinks-label-intranet/.
+
 Whitenton, Katherine. (2015). Top 3 IA Questions about Navigation Menus. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/ia-questions-navigation-menus/.
 
 ## Navigation
@@ -57,6 +59,8 @@ Hulseberg, A., & Monson, S. (2011). Investigating a Student-Driven Taxonomy for 
 Krug, Steve. (2013). Street Signs and Breadcrumbs. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
 Nielsen, Jakob. (2013). User Expertise Stagnates at Lower Levels. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/stagnating-expertise/.
+
+Pernice, Kara. (2014). Quicklinks: Bad Label or Indicative of Usability Issues. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/quicklinks-label-intranet/.
 
 Whitenton, Katherine. (2015). Top 3 IA Questions about Navigation Menus. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/ia-questions-navigation-menus/.
 
