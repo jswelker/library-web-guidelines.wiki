@@ -43,6 +43,8 @@ Nielsen, Jakob. (2003). Information Foraging: Why Google Makes People Leave Your
 
 Nielsen, Jakob. (2011). Mini-IA: Structuring the Information About a Concept. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/mini-ia-structuring-information/
 
+Whitenton, Katherine. (2015). Top 3 IA Questions about Navigation Menus. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/ia-questions-navigation-menus/.
+
 ## Navigation
 ### Sources
 
@@ -53,6 +55,8 @@ Hulseberg, A., & Monson, S. (2011). Investigating a Student-Driven Taxonomy for 
 Krug, Steve. (2013). Street Signs and Breadcrumbs. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
 Nielsen, Jakob. (2013). User Expertise Stagnates at Lower Levels. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/stagnating-expertise/.
+
+Whitenton, Katherine. (2015). Top 3 IA Questions about Navigation Menus. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/ia-questions-navigation-menus/.
 
 ## Home page
 ### Sources
@@ -92,6 +96,8 @@ Krug, Steve. (2013). Omit Needless Words. In _Don't Make Me Think, Revisited: a 
 ## Searching
 ### Sources
 Krug, Steve. (2013). Street Signs and Breadcrumbs. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
+
+Sherwin, Katie. (2015). Scoped Search: Dangerous, but Sometimes Useful. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/scoped-search/.
 
 ## Subject Guides
 ### Sources
