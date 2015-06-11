@@ -10,9 +10,12 @@ Pendell, Kimberly D., and Michael S. Bowman. "Usability Study of a Library's Mob
 
 ## Typefaces and Readability
 ### Sources
-Schlatter, Tania & Levinson, Deborah. (2013) Type. In _Visual Usability_.
 
 Krug, Steve. (2013). Accessibility and You. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
+
+Nielsen, Jakob and Loranger, Hoa. (2006). Typography: Readability and Legibility. In Prioritizing Web Usability. Berkeley, CA: New Riders.
+
+Schlatter, Tania & Levinson, Deborah. (2013) Type. In _Visual Usability_.
 
 ## Colorblindness Accommodation
 ### Sources
