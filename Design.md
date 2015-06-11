@@ -97,8 +97,10 @@ Krug, Steve. (2013). Omit Needless Words. In _Don't Make Me Think, Revisited: a 
 
 Nielson, Jakob. (2011). Mini-IA: Structuring the Information About a Concept. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/mini-ia-structuring-information/
 
-## Color
+## Color and Font
 ### Sources
+Nielsen, Jakob. (2007). Fancy Formatting, Fancy Words = Looks Like a Promotion = Ignored. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/fancy-formatting-looks-like-an-ad/.
+
 Schlatter, Tania & Levinson, Deborah. (2013). Color. In _Visual Usability_.
 
 ## Images
@@ -110,10 +112,13 @@ Schlatter, Tania & Levinson, Deborah. (2013). Imagery. In _Visual Usability_.
 
 ## Forms and Controls
 ### Sources
+Budiu, Raluca. (2015). Accordions on Mobile. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/mobile-accordions/
 
 Krug, Steve. (2013). Billboard Design 101. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
 
 Krug, Steve. (2013). Omit Needless Words. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
+
+Nielsen, Jakob. (2013). Auto-Forwarding Carousels and Accordions Annoy Users and Reduce Visibility. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/auto-forwarding/.
 
 Nielsen, Jakob. (2013). Explicitly State the Difference Between Options. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/explicit-differences/.
 
