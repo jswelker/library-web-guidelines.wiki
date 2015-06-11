@@ -52,6 +52,8 @@ Loranger, Hoa. (2013). Avoid Category Names That Suck. In Nielson Norman Group: 
 
 Loranger, Hoa. (2014). Accordions Are Not Always the Answer for Complex Content on Desktops. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/accordions-complex-content/
 
+Morville, Peter and Rosenfeld, Louis. (2006). Organization Systems. In Information Architecture for the World Wide Web. Cambridge: O'Reilly.
+
 Nielsen, Jakob. (1997). How Users Read on the Web. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/how-users-read-on-the-web/.
 
 Nielsen, Jakob. (2003). Information Foraging: Why Google Makes People Leave Your Site Faster. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/information-scent/.
@@ -80,6 +82,8 @@ Cardello, Jennifer and Whitenton, Kathryn. (2014). Killing Off the Global Naviga
 Hulseberg, A., & Monson, S. (2011). Investigating a Student-Driven Taxonomy for Library Website Design. Journal Of Electronic Resources Librarianship, 23(4), 361-378.    
 
 Krug, Steve. (2013). Street Signs and Breadcrumbs. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
+
+Morville, Peter and Rosenfeld, Louis. (2006). Navigation Systems. In Information Architecture for the World Wide Web. Cambridge: O'Reilly.
 
 Nielsen, Jakob. (2013). User Expertise Stagnates at Lower Levels. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/stagnating-expertise/.
 
