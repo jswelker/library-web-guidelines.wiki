@@ -106,6 +106,8 @@ Nielson, Jakob. (2011). Mini-IA: Structuring the Information About a Concept. In
 ### Sources
 Nielsen, Jakob. (2007). Fancy Formatting, Fancy Words = Looks Like a Promotion = Ignored. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/fancy-formatting-looks-like-an-ad/.
 
+Nielsen, Jakob. (2012). Serif vs. Sans-Serif Fonts for HD Screens. In Nielson Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/serif-vs-sans-serif-fonts-hd-screens/.
+
 Schlatter, Tania & Levinson, Deborah. (2013). Color. In _Visual Usability_.
 
 ## Images
