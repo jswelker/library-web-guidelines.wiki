@@ -85,6 +85,8 @@ Krug, Steve. (2013). Street Signs and Breadcrumbs. In _Don't Make Me Think, Revi
 
 Morville, Peter and Rosenfeld, Louis. (2006). Navigation Systems. In Information Architecture for the World Wide Web. Cambridge: O'Reilly.
 
+Nielsen, Jakob. (2009). Mega Menus Work Well for Site Navigation. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/mega-menus-work-well/.
+
 Nielsen, Jakob. (2013). User Expertise Stagnates at Lower Levels. In Nielsen Norman Group: Evidence-Based User Experience Research, Training, and Consulting. Retrieved from http://www.nngroup.com/articles/stagnating-expertise/.
 
 Nielsen, Jakob and Loranger, Hoa. (2006). Navigation and Information Architecture. In Prioritizing Web Usability. Berkeley, CA: New Riders.
