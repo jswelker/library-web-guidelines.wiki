@@ -1,3 +1,9 @@
+## Contents
+- Overview of Design Concepts
+- Applying Design Concepts
+- Administrative Strategies
+
+
 **This organizational structure is out of date**
 
 ## Contents
