@@ -9,6 +9,10 @@ EBSCO Information Services
 User Experience Librarian  
 Baruch College (NY)
 
+**Lisa Gayhart**  
+Digital Communications Services Librarian  
+University of Toronto Libraries (ON, CAN) 
+
 **Vicki Siler**  
 Emerging Technologies Librarian  
 Elon University (NC) 
@@ -21,8 +25,5 @@ New York City College of Technology (NY)
 Information Technology Librarian  
 University of Central Missouri (MO)  
 
-**Lisa Gayhart**  
-Digital Communications Services Librarian  
-University of Toronto Libraries (ON, CAN) 
 
 
