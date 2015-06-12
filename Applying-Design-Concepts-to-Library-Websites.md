@@ -1,3 +1,6 @@
+## Summary
+This section is where we will discuss applying design principles to the various parts of a library website: home pages, subject guides, search, navigation, etc. This is where we will make most direct recommendations related to how library websites should work.
+
 ## Mobile-friendliness and Responsive Design
 ### Sources
 Krug, Steve. (2013). Mobile: It's Not Just a City in Alabama Anymore. In _Don't Make Me Think, Revisited: a Common Sense Approach to Web Usability_.
