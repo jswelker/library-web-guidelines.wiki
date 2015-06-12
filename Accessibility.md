@@ -27,3 +27,8 @@ Krug, Steve. (2013). Accessibility and You. In _Don't Make Me Think, Revisited: 
 
 ## Legacy Browser Support
 ### Sources
+
+## WCAG 2.0
+### Sources
+
+W3C. How to Meet WCAG 2.0. Retrieved from http://www.w3.org/WAI/WCAG20/quickref/. 
