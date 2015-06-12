@@ -1,3 +1,6 @@
+## Summary
+This section is where we will discuss management strategies libraries can use to build effective websites.
+
 ## Development Cycles and Agile Methodology
 ### Sources
 
