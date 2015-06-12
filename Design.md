@@ -191,7 +191,7 @@ Ouellelte, D. (2011). Subject Guides in Academic Libraries: A User-Centred Study
 
 Schofield, Michael. (2015). LibGuides - How Useable is the Three Column Layout? In LibUX: Design and User Experience for Libraries. Retrieved from http://libux.co/usability-of-multiple-column-layouts/.
 
-Sinkinson, C., Alexander, S., Hicks, A., & Kahn, M. (2012). Guiding design: Exposing librarian and student mental models of research guides. Portal : Libraries and the Academy, 12(1), 63-84. Retrieved from http://search.proquest.com/docview/918113017?accountid=6143
+Sinkinson, C., Alexander, S., Hicks, A., & Kahn, M. (2012). Guiding design: Exposing librarian and student mental models of research guides. Portal : Libraries and the Academy, 12(1), 63-84. 
 
 Sonsteby, A., & Dejonghe, J. (2013). Usability Testing, User-Centered Design, and LibGuides Subject Guides: A Case Study. Journal Of Web Librarianship, 7(1), 83-94. 
 
