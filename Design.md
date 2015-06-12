@@ -187,6 +187,8 @@ Modules Usability Testing Report. La Trobe University Libraries. Retrieved from 
 
 Gonzalez, A. C., & Westbrock, T. (2010). Reaching Out with LibGuides: Establishing a Working Set of Best Practices. Journal Of Library Administration, 50(5/6), 638-656. 
 
+Lemieux, M., & Powelson, S. (2014). Results of a Usability Study to Test the Redesign of the Health Sciences Library Web Page. Journal Of The Canadian Health Libraries Association (JCHLA), 32(2), 49-54.
+
 Ouellelte, D. (2011). Subject Guides in Academic Libraries: A User-Centred Study of Uses and Perceptions. Canadian Journal Of Information & Library Sciences, 35(4), 436-451.
 
 Schofield, Michael. (2015). LibGuides - How Useable is the Three Column Layout? In LibUX: Design and User Experience for Libraries. Retrieved from http://libux.co/usability-of-multiple-column-layouts/.
