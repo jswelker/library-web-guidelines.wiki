@@ -1,7 +1,7 @@
 ## Contents
 - Overview of Design Concepts
 - Applying Design Concepts
-- Administrative Strategies
+- Administrative Strategies for Building Usable Websites
 
 
 **This organizational structure is out of date**
