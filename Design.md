@@ -182,8 +182,16 @@ Sherwin, Katie. (2015). Scoped Search: Dangerous, but Sometimes Useful. In Niels
 ## Subject Guides
 ### Sources
 
+Corbin, Jenny, and Sharon Karasmanis. (2009). Health Sciences Information Literacy
+Modules Usability Testing Report. La Trobe University Libraries. Retrieved from http://arrow.latrobe.edu.au:8080/vital/access/manager/Repository/latrobe:20690.
+
+Gonzalez, A. C., & Westbrock, T. (2010). Reaching Out with LibGuides: Establishing a Working Set of Best Practices. Journal Of Library Administration, 50(5/6), 638-656. 
+
+Ouellelte, D. (2011). Subject Guides in Academic Libraries: A User-Centred Study of Uses and Perceptions. Canadian Journal Of Information & Library Sciences, 35(4), 436-451.
 
 Schofield, Michael. (2015). LibGuides - How Useable is the Three Column Layout? In LibUX: Design and User Experience for Libraries. Retrieved from http://libux.co/usability-of-multiple-column-layouts/.
+
+Sinkinson, C., Alexander, S., Hicks, A., & Kahn, M. (2012). Guiding design: Exposing librarian and student mental models of research guides. Portal : Libraries and the Academy, 12(1), 63-84. Retrieved from http://search.proquest.com/docview/918113017?accountid=6143
 
 Sonsteby, A., & Dejonghe, J. (2013). Usability Testing, User-Centered Design, and LibGuides Subject Guides: A Case Study. Journal Of Web Librarianship, 7(1), 83-94. 
 
