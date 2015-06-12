@@ -182,9 +182,10 @@ Sherwin, Katie. (2015). Scoped Search: Dangerous, but Sometimes Useful. In Niels
 ## Subject Guides
 ### Sources
 
+
 Schofield, Michael. (2015). LibGuides - How Useable is the Three Column Layout? In LibUX: Design and User Experience for Libraries. Retrieved from http://libux.co/usability-of-multiple-column-layouts/.
 
-
+Sonsteby, A., & Dejonghe, J. (2013). Usability Testing, User-Centered Design, and LibGuides Subject Guides: A Case Study. Journal Of Web Librarianship, 7(1), 83-94. 
 
 ## Library Hours
 ### Sources
