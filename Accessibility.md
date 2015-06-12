@@ -28,7 +28,10 @@ Krug, Steve. (2013). Accessibility and You. In _Don't Make Me Think, Revisited: 
 ## Legacy Browser Support
 ### Sources
 
-## WCAG 2.0
+## Standards
 ### Sources
 
+United States Department of Justice. Website Accessibility Under Title II of the ADA. In ADA Best Practices Tool Kit for State and Local Governments. Retrieved from http://www.ada.gov/pcatoolkit/chap5toolkit.htm. 
+
 W3C. How to Meet WCAG 2.0. Retrieved from http://www.w3.org/WAI/WCAG20/quickref/. 
+
